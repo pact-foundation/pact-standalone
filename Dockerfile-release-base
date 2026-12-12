@@ -1,4 +1,4 @@
-FROM --platform=linux/amd64 ruby:3.4.13-alpine@sha256:6da3ea1a535eac195b4c4c34007936dda0a3c97468199c28c599e265baa195e7
+FROM --platform=linux/amd64 ruby:3.4.13-alpine@sha256:3af758c1d12f4eb19bd17502f489eadea68849810d609a4cf700ae323934b3ea
 
 # Installation path
 ENV HOME=/app
